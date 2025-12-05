@@ -4,9 +4,12 @@
       <q-toolbar>
         <q-btn flat dense round icon="menu" aria-label="Menu" @click="toggleLeftDrawer" />
 
-        <q-toolbar-title> Quasar App </q-toolbar-title>
+        <q-toolbar-title> ALTA DE CUPONES </q-toolbar-title>
 
         <div>Quasar v{{ $q.version }}</div>
+
+
+
       </q-toolbar>
     </q-header>
 
@@ -70,6 +73,12 @@ const linksList = [
     caption: 'Community Quasar projects',
     icon: 'favorite',
     link: 'https://awesome.quasar.dev',
+  },
+  {
+    title: 'FORMULARIO ALTA CUPONES',
+    caption: 'PARA DAR ALTA DE FORMUALRIO',
+    icon: '🎟️',
+    link: 'http://localhost:9001/#/cupones/nuevo',
   },
 ]
 
